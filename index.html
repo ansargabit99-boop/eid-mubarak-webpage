@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Eid Mubarak - Ultimate Premium Experience</title>
+    <!-- Google Fonts for typography and Arabic text -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Full-screen Canvas for WebGL / Particle Effects (Stars, Orbs, Fireworks) -->
+    <canvas id="magic-canvas"></canvas>
+
+    <!-- Cinematic Flashlight that follows cursor -->
+    <div id="cursor-light"></div>
+
+    <!-- Parallax Background Elements -->
+    <div class="parallax-layer" data-speed="0.05">
+        <div class="crescent-moon"></div>
+    </div>
+
+    <div class="parallax-layer" data-speed="0.1">
+        <div class="mosque-silhouette"></div>
+    </div>
+
+    <!-- UI Overlay container -->
+    <main class="ui-layer">
+
+
+        <!-- Main Glassmorphism Greeting Card -->
+        <div class="glass-card" id="greeting-card">
+            <div class="card-content">
+                <!-- Lanterns attached to the card -->
+                <div class="lantern-container left">
+                    <div class="lantern glow"></div>
+                </div>
+                <div class="lantern-container right">
+                    <div class="lantern glow"></div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="text-content">
+                    <h1 class="arabic-text">عيد مبارك</h1>
+                    <h2 class="english-text">EID MUBARAK</h2>
+
+                    <div class="divider">
+                        <span class="star-icon">✦</span>
+                    </div>
+
+                    <p class="greeting-message">May Allah accept good deeds from us and from you</p>
+
+                    <p class="personalized-name" id="display-name">From Us to You</p>
+                </div>
+
+                <!-- Personalization Input -->
+                <div class="personalize-form">
+                    <div class="input-group">
+                        <input type="text" id="name-input" placeholder="Type your name here..." autocomplete="off">
+                        <button id="update-btn" class="gold-btn">Personalize</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Lunar Phase Section -->
+    <section class="lunar-section" id="lunar-section">
+        <div class="lunar-background"></div>
+        <div class="lunar-content">
+            <h2 class="section-title">The Journey of Ramadan</h2>
+            <div class="moon-container">
+                <div class="moon-phase" id="moon-phase"></div>
+            </div>
+            <div class="slider-wrapper">
+                <input type="range" min="1" max="30" value="1" class="ramadan-slider" id="lunar-slider">
+                <div class="slider-glow"></div>
+            </div>
+            <p class="day-label">Day <span id="day-display">1</span> - The New Crescent</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
